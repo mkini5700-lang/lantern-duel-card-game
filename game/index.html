@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Duel — a card duel on the night river</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="fit">
+  <main id="stage" aria-label="Lantern Duel card game">
+    <section id="foe-panel" class="panel" aria-label="Opponent"></section>
+    <div id="foe-hand" aria-label="Opponent hand"></div>
+    <div id="round-badge"></div>
+    <aside id="lantern-panel" aria-label="The Great Lantern"></aside>
+    <div id="log" aria-label="Duel log"></div>
+    <section id="board" aria-label="Three lanes"></section>
+    <aside id="rail">
+      <div id="resonance-panel"></div>
+      <button id="end-turn" data-action="end">END TURN ⚔</button>
+      <button id="burn-btn" data-action="burn">🔥 BURN → +1 OIL</button>
+      <div id="hint"></div>
+      <div class="rail-keys">1–8 card · ←→ lane · Enter play<br>B burn · Space end · M mute</div>
+    </aside>
+    <section id="you-panel" class="panel" aria-label="You"></section>
+    <section id="hand" aria-label="Your hand"></section>
+    <div id="overlay"></div>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
